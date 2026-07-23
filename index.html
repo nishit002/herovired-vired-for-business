@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Global Immersion for Leaders | Hero Vired for Business</title>
+<meta name="description" content="Global leadership immersion programs at MIT, INSEAD, Chicago and Berkeley. Tailored corporate leadership development for IT, GCC, BFSI, Manufacturing, Pharma and FMCG. Trusted by BPCL, Schneider, ITC, BCG, HDFC Bank and more." />
+<meta name="keywords" content="global immersion program, corporate leadership development program, corporate leadership program, leadership development programs for companies, executive education india" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0A0F1E; --ink-2:#111834; --ink-3:#182046;
+    --paper:#F6F3EC; --paper-2:#EEE9DC;
+    --gold:#C6A15B; --gold-deep:#A67C2E; --gold-soft:#F0E4CC;
+    --teal:#1F6F6B; --green:#1E7A4C; --green-soft:#DCEFE2; --berry:#8A3B4C;
+    --line:rgba(255,255,255,.12); --line-dark:rgba(10,15,30,.11);
+    --muted:#9AA3BE; --muted-dark:#5A5F55;
+    --maxw:1200px; --r:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;font-weight:500;line-height:1.1;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep)}
+  .ink .eyebrow{color:var(--gold)}
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-weight:600;font-size:15px;padding:13px 24px;border-radius:100px;transition:.25s;cursor:pointer;border:1px solid transparent;white-space:nowrap}
+  .btn-gold{background:var(--gold);color:#1A130B}.btn-gold:hover{background:#d6b673;transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line);color:#EAECF5}.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .arrow{transition:transform .25s}.btn:hover .arrow{transform:translateX(3px)}
+  .ink{background:var(--ink);color:#EAECF5}
+  .pad{padding:84px 0}
+  .sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+  .sechead h2{font-size:clamp(2.1rem,4vw,3.2rem);max-width:720px;line-height:1.04}
+  .sechead p{color:var(--muted-dark);max-width:380px;font-size:15px}
+  .ink .sechead p{color:var(--muted)}
+  .rv{opacity:0;transform:translateY(20px);transition:.6s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+
+  /* NAV */
+  header.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:.35s}
+  header.nav .bar{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:var(--maxw);margin:0 auto}
+  header.nav.scrolled{background:rgba(10,15,30,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff}
+  .brand .logoimg{height:24px;width:auto;display:block}
+  .brand small{font-size:10px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);border-left:1px solid var(--line);padding-left:10px}
+  .navlinks{display:flex;gap:26px;font-size:14px;color:#C7CCDE;font-weight:500}
+  .navlinks a:hover{color:var(--gold)}
+  @media(max-width:960px){.navlinks{display:none}}
+
+  /* HERO */
+  .hero{background:var(--ink);color:#EAECF5;position:relative;overflow:hidden;padding:132px 0 66px}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(820px 500px at 84% 4%,rgba(198,161,91,.15),transparent 60%),radial-gradient(680px 480px at 2% 98%,rgba(31,111,107,.14),transparent 60%);z-index:0}
+  .globe{position:absolute;right:-190px;top:10px;width:520px;height:520px;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 34px,rgba(198,161,91,.09) 34px 35px),repeating-linear-gradient(90deg,transparent 0 34px,rgba(198,161,91,.06) 34px 35px);-webkit-mask:radial-gradient(circle,#000 61%,transparent 62%);mask:radial-gradient(circle,#000 61%,transparent 62%);opacity:.5;animation:spin 100s linear infinite;z-index:0}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}
+  @media(max-width:960px){.hero .wrap{grid-template-columns:1fr;gap:34px}}
+  .hero h1{font-size:clamp(2.2rem,4.8vw,3.7rem);margin:16px 0 0}
+  .hero h1 em{font-style:italic;color:var(--gold)}
+  .hero .sub{font-size:1.1rem;color:#C7CCDE;max-width:520px;margin:16px 0 0}
+  .hero .cta{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+  .hero .campus-row{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;font-family:'Fraunces';font-size:1.1rem;color:#D7DBEA;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+  .hero .campus-row i{width:4px;height:4px;border-radius:50%;background:var(--gold)}
+  /* form */
+  .formcard{background:var(--paper);color:var(--ink);border-radius:20px;padding:28px 26px;box-shadow:0 40px 80px -44px rgba(0,0,0,.6)}
+  .formcard .tag{display:inline-block;background:var(--green-soft);color:var(--green);font-size:12px;font-weight:600;padding:6px 12px;border-radius:100px}
+  .formcard h3{font-size:1.4rem;margin:12px 0 14px}
+  .formcard .fld{margin-bottom:11px}
+  .formcard label{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted-dark);margin-bottom:5px}
+  .formcard input,.formcard select{width:100%;padding:11px 13px;border:1px solid var(--line-dark);border-radius:10px;font-family:inherit;font-size:14px;background:#fff;color:var(--ink)}
+  .formcard input:focus,.formcard select:focus{outline:none;border-color:var(--gold-deep)}
+  .formcard .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .formcard button{width:100%;justify-content:center;margin-top:4px}
+  .formcard .fine{font-size:11px;color:var(--muted-dark);text-align:center;margin-top:9px}
+
+  /* CLIENT STRIP */
+  .strip{background:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;overflow:hidden}
+  .strip .lbl{text-align:center;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .track{display:flex;gap:40px;white-space:nowrap;animation:marq 32s linear infinite;font-family:'Fraunces';font-size:1.2rem;color:#C7CCDE}
+  @keyframes marq{to{transform:translateX(-50%)}}
+
+  /* OFFERINGS */
+  .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  @media(max-width:900px){.offers{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.offers{grid-template-columns:1fr}}
+  .offer{background:#fff;border:1px solid var(--line-dark);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;transition:.25s}
+  .offer:hover{transform:translateY(-4px);box-shadow:0 26px 50px -32px rgba(10,15,30,.45);border-color:var(--gold)}
+  .offer .flag{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);background:var(--gold-soft);padding:5px 11px;border-radius:100px;align-self:flex-start}
+  .offer h3{font-size:1.32rem;margin:14px 0 8px}
+  .offer p{color:var(--muted-dark);font-size:14px;flex:1}
+  .offer .meta{margin-top:16px;padding-top:14px;border-top:1px solid var(--line-dark);display:flex;flex-direction:column;gap:5px}
+  .offer .meta div{font-size:12.5px;color:var(--muted-dark);display:flex;gap:8px}
+  .offer .meta b{color:var(--ink);font-weight:600;min-width:64px}
+
+  /* DESTINATION CARDS (GIX-style) */
+  .dests{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
+  @media(max-width:1000px){.dests{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:680px){.dests{grid-template-columns:1fr 1fr}}
+  @media(max-width:440px){.dests{grid-template-columns:1fr}}
+  .dest{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 20px 40px -30px rgba(10,15,30,.5);transition:.3s;cursor:pointer}
+  .dest:hover{transform:translateY(-6px);box-shadow:0 34px 60px -30px rgba(10,15,30,.6)}
+  .dest .img{position:relative;height:260px;background-size:cover;background-position:center}
+  @media(max-width:1000px){.dest .img{height:230px}}
+  .dest .img::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,15,30,.05),rgba(10,15,30,.35))}
+  .dest .arc{position:absolute;inset:0;background:center/78% no-repeat url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><circle cx='100' cy='100' r='82' fill='none' stroke='white' stroke-opacity='0.7' stroke-width='1.3' stroke-dasharray='3 7'/></svg>")}
+  .dest .plane{position:absolute;top:20%;left:16%;color:#fff;font-size:19px;transform:rotate(38deg);filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+  .dest .flag{position:absolute;top:13px;right:13px;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:20px;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+  .dest .go{position:absolute;right:13px;bottom:13px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:17px;transition:.25s}
+  .dest:hover .go{background:var(--gold);color:var(--ink)}
+  .dest .cap{padding:16px 18px 20px;background:#fff}
+  .dest .cap h3{font-size:1.35rem;color:var(--ink)}
+  .dest .cap span{display:block;color:var(--muted-dark);font-size:12.5px;font-weight:600;letter-spacing:.03em;margin-top:3px}
+
+  /* INDUSTRY TABLE */
+  .tablewrap{margin-top:40px;border:1px solid var(--line-dark);border-radius:var(--r);overflow:hidden;background:#fff}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:15px 20px;font-size:14.5px;vertical-align:top}
+  th{background:var(--ink);color:#EAECF5;font-family:'Inter';font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  td{border-bottom:1px solid var(--line-dark)}
+  tr:last-child td{border-bottom:none}
+  tr:nth-child(even) td{background:#FBF9F3}
+  td.ind{font-family:'Fraunces';font-size:1.05rem;font-weight:500;white-space:nowrap}
+  td.aud{color:var(--muted-dark);font-size:13px}
+  @media(max-width:720px){td,th{padding:12px 12px;font-size:13px}td.ind{font-size:.95rem;white-space:normal}}
+
+  /* STATS BAND */
+  .band{background:var(--gold);color:#1A130B}
+  .band .row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  @media(max-width:760px){.band .row{grid-template-columns:1fr 1fr;gap:30px 20px}}
+  .band .stat{font-family:'Fraunces';font-size:clamp(2.2rem,5vw,3.2rem);line-height:1}
+  .band .lbl{font-size:13.5px;font-weight:500;margin-top:6px;color:#3a2e18}
+
+  /* CLIENTS WALL */
+  .logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+  .chip{border:1px solid var(--line-dark);border-radius:100px;padding:10px 18px;font-weight:600;font-size:14.5px;background:#fff}
+
+  /* TESTIMONIALS */
+  .quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+  @media(max-width:760px){.quotes{grid-template-columns:1fr}}
+  .quote{border:1px solid var(--line-dark);border-radius:var(--r);padding:26px;background:#fff}
+  .quote .mpill{display:inline-block;background:var(--green-soft);color:var(--green);font-weight:600;font-size:13px;padding:6px 13px;border-radius:100px}
+  .quote p{font-size:1rem;color:#2a2f45;margin:14px 0 16px}
+  .quote .who{display:flex;align-items:center;gap:11px}
+  .quote .av{width:38px;height:38px;border-radius:9px;background:linear-gradient(135deg,var(--gold),var(--gold-deep));display:grid;place-items:center;color:#1A130B;font-weight:700;font-family:'Fraunces'}
+  .quote .who b{font-size:14px;display:block}.quote .who small{color:var(--muted-dark);font-size:12px}
+
+  /* AUDIENCE CHIPS */
+  .indchips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+  .indchips span{border:1px solid var(--line-dark);border-radius:100px;padding:8px 15px;font-size:13px;color:var(--muted-dark);background:#fff}
+
+  /* FAQ */
+  .faq{max-width:840px;margin-top:34px}
+  details{border-bottom:1px solid var(--line-dark);padding:18px 0}
+  details summary{font-family:'Fraunces';font-size:1.18rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--gold-deep);transition:.2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--muted-dark);margin-top:11px;font-size:15px;max-width:740px}
+
+  /* FINAL CTA */
+  .finalcta{background:linear-gradient(160deg,var(--ink-2),var(--ink));text-align:center}
+  .finalcta h2{font-size:clamp(1.9rem,4vw,3rem);color:#fff;max-width:720px;margin:14px auto 0}
+  .finalcta .btn{margin-top:26px}
+  .finalcta .assure{margin-top:16px;color:var(--muted);font-size:13px}
+
+  /* DELIVERS CARDS */
+  .deliver{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  @media(max-width:820px){.deliver{grid-template-columns:1fr}}
+  .dcard{background:#fff;border:1px solid var(--line-dark);border-radius:16px;padding:28px;transition:.25s}
+  .dcard:hover{transform:translateY(-4px);box-shadow:0 24px 46px -32px rgba(10,15,30,.45)}
+  .dcard .st{font-family:'Fraunces';font-size:2.7rem;color:var(--gold-deep);line-height:1}
+  .dcard h4{font-size:1.28rem;margin:8px 0 8px}
+  .dcard p{color:var(--muted-dark);font-size:14.5px}
+
+  /* PYRAMID */
+  .pyr{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:44px}
+  .pyr .row{color:#fff;border-radius:12px;padding:22px 30px;display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;transition:.25s}
+  .pyr .row:hover{transform:scale(1.015)}
+  .pyr .r1{max-width:56%;background:linear-gradient(100deg,#A67C2E,#8a6425)}
+  .pyr .r2{max-width:72%;background:linear-gradient(100deg,#1F6F6B,#164f4b)}
+  .pyr .r3{max-width:86%;background:linear-gradient(100deg,#3a4a86,#28325f)}
+  .pyr .r4{max-width:100%;background:linear-gradient(100deg,#182046,#111834)}
+  .pyr .lvl{font-family:'Fraunces';font-size:1.35rem;line-height:1.1}
+  .pyr .lvl small{display:block;font-family:'Inter';font-size:12px;font-weight:500;color:rgba(255,255,255,.7);letter-spacing:.02em;margin-top:3px}
+  .pyr .prog{text-align:right;font-size:14px;min-width:200px}
+  .pyr .prog b{display:block;font-size:15px;color:#fff}
+  .pyr .prog span{color:rgba(255,255,255,.72);font-size:12.5px}
+  @media(max-width:680px){.pyr .row{max-width:100%!important;flex-direction:column;align-items:flex-start;gap:8px;padding:18px 20px}.pyr .prog{text-align:left;min-width:0}}
+
+  /* CTA BAR (repeatable) */
+  .ctabar{background:linear-gradient(120deg,var(--ink-2),var(--ink));border-radius:20px;padding:34px 38px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .ctabar h3{color:#fff;font-size:clamp(1.4rem,2.6vw,1.9rem);max-width:640px}
+  .ctabar .btn{flex:none}
+
+  /* CAMPUS GALLERY */
+  .gallery{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:12px;margin-top:40px;grid-auto-rows:220px}
+  @media(max-width:820px){.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+  @media(max-width:480px){.gallery{grid-template-columns:1fr}}
+  .gitem{position:relative;border-radius:14px;overflow:hidden;background-size:cover;background-position:center}
+  .gitem.tall{grid-row:span 2}
+  @media(max-width:820px){.gitem.tall{grid-row:span 1}}
+  .gitem::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,15,30,.7))}
+  .gitem span{position:absolute;left:16px;bottom:14px;color:#fff;font-weight:600;font-size:13.5px;z-index:2;letter-spacing:.02em}
+
+  /* TABS COMPONENT (persona) */
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:34px;border-bottom:1px solid var(--line-dark)}
+  .tabs button{font-family:inherit;font-size:14.5px;font-weight:600;color:var(--muted-dark);background:none;border:none;padding:13px 18px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:.2s}
+  .tabs button.active{color:var(--ink);border-color:var(--gold-deep)}
+  .tabpanes{margin-top:30px}
+  .tabpane{display:none;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .tabpane.active{display:grid}
+  @media(max-width:820px){.tabpane.active{grid-template-columns:1fr;gap:22px}}
+  .tabpane h3{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:8px}
+  .statpanel{border-radius:20px;padding:34px;color:#fff;display:flex;flex-direction:column;gap:16px;justify-content:center;min-height:200px}
+  .statpanel .sp{border-bottom:1px solid rgba(255,255,255,.22);padding-bottom:14px}
+  .statpanel .sp:last-child{border-bottom:none;padding-bottom:0}
+  .statpanel .sp b{font-family:'Fraunces';font-size:2.3rem;line-height:1;display:block}
+  .statpanel .sp span{font-size:13.5px;opacity:.9}
+  .sp-a{background:linear-gradient(150deg,#1F6F6B,#0d3f3c)}
+  .sp-b{background:linear-gradient(150deg,#A67C2E,#5f4416)}
+  .sp-c{background:linear-gradient(150deg,#3a4a86,#141a3c)}
+  .sp-d{background:linear-gradient(150deg,#8A3B4C,#41161f)}
+
+  /* persona bullets */
+  .plist{margin-top:16px;display:flex;flex-direction:column;gap:11px}
+  .plist div{display:flex;gap:11px;align-items:flex-start;font-size:15px;color:#C7CCDE}
+  .plist div::before{content:"";width:19px;height:19px;flex:none;margin-top:2px;border-radius:5px;background:var(--gold);-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='black' d='M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z'/></svg>") center/13px no-repeat;mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='black' d='M9 16.2l-3.5-3.5L4 14.2 9 19.2 20 8.2l-1.5-1.5z'/></svg>") center/13px no-repeat}
+  .persona .tabpane h3{color:#fff}
+  .persona .tabs button{color:var(--muted)}
+  .persona .tabs button.active{color:#fff;border-color:var(--gold)}
+  .persona .tabs{border-bottom-color:var(--line)}
+  .persona .pl{color:var(--muted);font-size:1.02rem}
+
+  /* HOW IT HELPS — INFOGRAPHIC */
+  .helpgrid{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:stretch;margin-top:44px}
+  @media(max-width:900px){.helpgrid{grid-template-columns:1fr;gap:10px}}
+  .hcol{background:#fff;border:1px solid var(--line-dark);border-radius:16px;padding:26px}
+  .hcol.prog{background:linear-gradient(160deg,var(--ink-2),var(--ink));border-color:var(--gold)}
+  .hcol .htag{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep)}
+  .hcol.prog .htag{color:var(--gold)}
+  .hcol h4{font-size:1.12rem;margin:8px 0 14px}.hcol.prog h4{color:#fff}
+  .hcol ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .hcol li{font-size:14px;color:var(--muted-dark);display:flex;gap:9px;align-items:flex-start}
+  .hcol li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:6px;flex:none}
+  .hcol.prog li{color:#C7CCDE}
+  .hcol.prog li::before{background:var(--gold)}
+  .hcol .step{display:flex;gap:11px;align-items:baseline;margin-bottom:12px}
+  .hcol .step b{font-family:'Fraunces';color:var(--gold);font-size:1.2rem;min-width:22px}
+  .hcol .step span{color:#EAECF5;font-size:14.5px}
+  .harrow{display:grid;place-items:center;font-size:1.5rem;color:var(--gold-deep)}
+  @media(max-width:900px){.harrow{transform:rotate(90deg);padding:2px 0}}
+
+  /* RESOURCES / CASE STUDIES */
+  .rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+  @media(max-width:900px){.rgrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.rgrid{grid-template-columns:1fr}}
+  .rcard{background:#fff;border:1px solid var(--line-dark);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.25s;cursor:pointer}
+  .rcard:hover{transform:translateY(-5px);box-shadow:0 28px 54px -32px rgba(10,15,30,.5)}
+  .rcard .ri{height:150px;background-size:cover;background-position:center;position:relative}
+  .rcard .ri::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,15,30,.35))}
+  .rcard .rb{padding:20px;display:flex;flex-direction:column;flex:1}
+  .rcard .rtag{font-size:10.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--gold-deep)}
+  .rcard h4{font-size:1.06rem;margin:8px 0 8px;line-height:1.28}
+  .rcard p{font-size:13px;color:var(--muted-dark);flex:1}
+  .rcard .rlink{margin-top:14px;font-weight:600;font-size:13.5px;color:var(--gold-deep)}
+
+  /* mobile tab scroll + anchor offsets */
+  @media(max-width:640px){.tabs{overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}.tabs button{white-space:nowrap;flex:none}}
+  section[id],div[id]{scroll-margin-top:72px}
+
+  /* FOOTER */
+  footer{background:var(--ink);border-top:1px solid var(--line);padding:48px 0 34px;color:#EAECF5}
+  .fgrid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:26px}
+  footer .muted{color:var(--muted);font-size:13.5px;max-width:300px;margin-top:12px}
+  footer .fcol h5{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  footer .fcol a{display:block;color:#C7CCDE;font-size:14px;margin-bottom:8px}
+  footer .fcol a:hover{color:var(--gold)}
+  .fbot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:12.5px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="bar">
+    <a href="#top" class="brand"><img class="logoimg" src="hv-logo.svg" alt="Hero Vired" /><small>for Business</small></a>
+    <nav class="navlinks">
+      <a href="#offerings">Programs</a>
+      <a href="#how">How it helps</a>
+      <a href="#industries">By Industry</a>
+      <a href="#roles">For your role</a>
+      <a href="#resources">Resources</a>
+    </nav>
+    <a href="#hero-form" class="btn btn-gold">Book a consultation</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="globe" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--gold)">Hero Vired for Business · Global Immersion</span>
+      <h1>Global leadership immersion at the <em>world's top campuses.</em></h1>
+      <p class="sub">Corporate programs from 5-day campus immersions to multi-month journeys — at MIT, INSEAD, Chicago and Berkeley. Tailored to your industry, and built to grow, retain and promote your leaders.</p>
+      <div class="cta">
+        <a href="#offerings" class="btn btn-gold">View programs <span class="arrow">→</span></a>
+        <a href="#hero-form" class="btn btn-ghost">Book a consultation</a>
+      </div>
+      <div class="campus-row"><span>MIT</span><i></i><span>INSEAD</span><i></i><span>University of Chicago</span><i></i><span>UC Berkeley</span></div>
+    </div>
+    <div class="formcard" id="hero-form">
+      <span class="tag">Enterprise programs · CHRO, CXO &amp; L&amp;D</span>
+      <h3>Explore a program for your leaders</h3>
+      <form onsubmit="return handleSubmit(event)">
+        <div class="fld"><label>Full name</label><input required name="name" placeholder="Your name" /></div>
+        <div class="two">
+          <div class="fld"><label>Work email</label><input required type="email" name="email" placeholder="name@company.com" /></div>
+          <div class="fld"><label>Company</label><input required name="company" placeholder="Company" /></div>
+        </div>
+        <div class="two">
+          <div class="fld"><label>Designation</label><input required name="designation" placeholder="e.g. CHRO" /></div>
+          <div class="fld"><label>Leaders to develop</label><select name="team_size"><option value="">Select</option><option>Under 25</option><option>25–75</option><option>75–200</option><option>200+</option></select></div>
+        </div>
+        <button class="btn btn-gold" type="submit">Book a strategy consultation <span class="arrow">→</span></button>
+        <p class="fine">Confidential · Reply within one business day</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT STRIP -->
+<div class="strip">
+  <p class="lbl">Trusted by leaders from</p>
+  <div class="track">
+    <span>Bharat Petroleum</span><span>Schneider Electric</span><span>ITC</span><span>Boston Consulting Group</span><span>Colgate-Palmolive</span><span>HDFC Bank</span><span>Hero FinCorp</span><span>Poonawalla Fincorp</span><span>Ola</span><span>SKF</span><span>Nuvoco Vistas</span><span>Innovaccer</span>
+    <span>Bharat Petroleum</span><span>Schneider Electric</span><span>ITC</span><span>Boston Consulting Group</span><span>Colgate-Palmolive</span><span>HDFC Bank</span><span>Hero FinCorp</span><span>Poonawalla Fincorp</span><span>Ola</span><span>SKF</span><span>Nuvoco Vistas</span><span>Innovaccer</span>
+  </div>
+</div>
+
+<!-- OFFERINGS -->
+<section class="pad" id="offerings">
+  <div class="wrap">
+    <div class="sechead">
+      <div><span class="eyebrow">Programs</span><h2 class="rv">Built around global immersion</h2></div>
+      <p class="rv">Immersion at the core, with year-round development around it. Every program is customised to your context.</p>
+    </div>
+    <div class="offers">
+      <div class="offer rv">
+        <span class="flag">Flagship</span>
+        <h3>Global Leadership Immersion</h3>
+        <p>Senior leaders on a partner campus — faculty, global peers, live simulations and a capstone tied to your business.</p>
+        <div class="meta"><div><b>For</b> Senior leaders &amp; high-potentials</div><div><b>Duration</b> 5–10 days on campus + pre-work</div><div><b>Campus</b> MIT · Chicago · INSEAD · Berkeley</div></div>
+      </div>
+      <div class="offer rv">
+        <span class="flag">CXO</span>
+        <h3>Executive Program: Strategy, Innovation &amp; Leadership</h3>
+        <p>Live online sessions, campus immersion, strategic simulations and AI masterclasses for CXOs and business heads.</p>
+        <div class="meta"><div><b>For</b> CXOs, business heads (7+ yrs)</div><div><b>Duration</b> ~9 months, blended</div><div><b>Includes</b> Campus immersion + capstone</div></div>
+      </div>
+      <div class="offer rv">
+        <span class="flag">Custom</span>
+        <h3>Custom Leadership Cohorts</h3>
+        <p>Designed by level — first-time managers to C-suite — with content mapped to your strategy, run as sequenced cohorts.</p>
+        <div class="meta"><div><b>For</b> Any level, by design</div><div><b>Duration</b> 3–12 months, blended</div><div><b>Scale</b> Sequenced cohorts for large rollouts</div></div>
+      </div>
+      <div class="offer rv">
+        <span class="flag">Retention</span>
+        <h3>High-Potential &amp; Retention Track</h3>
+        <p>A structured journey for your top talent — the recognition and growth that keeps your best people engaged and building here.</p>
+        <div class="meta"><div><b>For</b> Identified high-potentials</div><div><b>Duration</b> 6–12 month journey</div><div><b>Focus</b> Growth, recognition, retention</div></div>
+      </div>
+      <div class="offer rv">
+        <span class="flag">Functional</span>
+        <h3>Functional Academies</h3>
+        <p>Technical fluency for modern leadership — Data &amp; AI, Finance and Product, built as applied capability tracks.</p>
+        <div class="meta"><div><b>For</b> Leaders &amp; teams by function</div><div><b>Duration</b> 8–16 weeks per track</div><div><b>Tracks</b> Data &amp; AI · Finance · Product</div></div>
+      </div>
+      <div class="offer rv">
+        <span class="flag">Short format</span>
+        <h3>Masterclasses &amp; Business Simulations</h3>
+        <p>Short, high-intensity sessions with global faculty and simulations — for leadership offsites and annual L&amp;D calendars.</p>
+        <div class="meta"><div><b>For</b> Leadership teams, offsites</div><div><b>Duration</b> 1–3 day intensives</div><div><b>Delivery</b> On-campus or in-company</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP PYRAMID -->
+<section class="pad" id="levels">
+  <div class="wrap">
+    <div class="sechead">
+      <div><span class="eyebrow">By leadership level</span><h2 class="rv">A program for every tier of your bench</h2></div>
+      <p class="rv">From the boardroom to your emerging leaders — each level gets the right depth, format and campus.</p>
+    </div>
+    <div class="pyr">
+      <div class="row r1 rv"><div class="lvl">C-Suite &amp; CXOs<small>Board-level, global mandate</small></div><div class="prog"><b>Executive Program · Global Immersion</b><span>~9 months / 5–10 day campus</span></div></div>
+      <div class="row r2 rv"><div class="lvl">Senior Leaders &amp; Business Heads<small>Running P&amp;Ls and functions</small></div><div class="prog"><b>Global Leadership Immersion</b><span>5–10 days on campus + capstone</span></div></div>
+      <div class="row r3 rv"><div class="lvl">High-Potentials<small>Your identified top 5%</small></div><div class="prog"><b>High-Potential &amp; Retention Track</b><span>6–12 month journey</span></div></div>
+      <div class="row r4 rv"><div class="lvl">Emerging Leaders &amp; Managers<small>The pipeline underneath</small></div><div class="prog"><b>Custom Cohorts · Functional Academies</b><span>8 weeks – 12 months, blended</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IT DELIVERS -->
+<section class="pad" style="background:var(--paper-2);padding:70px 0">
+  <div class="wrap">
+    <span class="eyebrow">Why companies invest</span>
+    <h2 class="rv" style="font-size:clamp(2rem,3.8vw,3rem);margin-top:6px;max-width:640px">Three business outcomes, one program</h2>
+    <div class="deliver">
+      <div class="dcard rv"><div class="st">5×</div><h4>Retain your top talent</h4><p>Replacing a senior leader can cost up to 5× developing one. An immersion is the recognition that keeps high-potentials from taking the recruiter's call.</p></div>
+      <div class="dcard rv"><div class="st">70%</div><h4>Build a ready bench</h4><p>Leadership grows mostly through experience (the 70·20·10 principle). Immersion accelerates high-potentials into successors ready for your critical seats.</p></div>
+      <div class="dcard rv"><div class="st">20+</div><h4>Go global with confidence</h4><p>A cohort spanning 20+ countries plus a live capstone — leaders return able to operate across markets and cultures, applied to your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REPEATED CTA -->
+<section style="padding:0 0 20px">
+  <div class="wrap">
+    <div class="ctabar rv">
+      <h3>Not sure which program fits your leaders? We'll map it with you.</h3>
+      <a href="#hero-form" class="btn btn-gold">Book a consultation <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT HELPS (INFOGRAPHIC) -->
+<section class="pad" id="how">
+  <div class="wrap">
+    <div class="sechead"><div><span class="eyebrow">How it helps</span><h2 class="rv">From a talent risk to a leadership advantage</h2></div>
+      <p class="rv">One designed journey turns your hardest people problems into your strongest bench.</p></div>
+    <div class="helpgrid rv">
+      <div class="hcol chal">
+        <span class="htag">Where you are</span>
+        <h4>The talent risk</h4>
+        <ul>
+          <li>High-potentials courted by competitors</li>
+          <li>Succession bench too thin at the top</li>
+          <li>Leaders untested outside the home market</li>
+        </ul>
+      </div>
+      <div class="harrow">→</div>
+      <div class="hcol prog">
+        <span class="htag">What we do</span>
+        <h4>The immersion</h4>
+        <div class="step"><b>1</b><span>Diagnose the objective with your CHRO &amp; L&amp;D</span></div>
+        <div class="step"><b>2</b><span>Immerse on a global campus — faculty, peers, simulations</span></div>
+        <div class="step"><b>3</b><span>Apply via a live capstone + 90-day plan</span></div>
+      </div>
+      <div class="harrow">→</div>
+      <div class="hcol res">
+        <span class="htag">Where you land</span>
+        <h4>The advantage</h4>
+        <ul>
+          <li>Top talent retained and visibly invested in</li>
+          <li>A bench ready for your critical seats</li>
+          <li>Leaders who can run the business anywhere</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS PARTNERSHIPS / DESTINATIONS -->
+<section class="pad ink" id="campuses">
+  <div class="wrap">
+    <div class="sechead">
+      <div><span class="eyebrow">Campus partnerships</span><h2 class="rv" style="color:#fff">Learn where the world's leaders are made</h2></div>
+      <p class="rv">Five destinations, four continents — each cohort matched to the campus that fits its objective.</p>
+    </div>
+    <div class="dests">
+      <div class="dest rv">
+        <div class="img" style="background-image:url('https://images.unsplash.com/photo-1501979376754-2ff867a4f659?w=800&q=80&auto=format&fit=crop')">
+          <div class="arc"></div><span class="plane">✈</span><span class="flag">🇺🇸</span><span class="go">↗</span>
+        </div>
+        <div class="cap"><h3>Boston</h3><span>MIT · United States</span></div>
+      </div>
+      <div class="dest rv">
+        <div class="img" style="background-image:url('https://images.unsplash.com/photo-1494522855154-9297ac14b55f?w=800&q=80&auto=format&fit=crop')">
+          <div class="arc"></div><span class="plane">✈</span><span class="flag">🇺🇸</span><span class="go">↗</span>
+        </div>
+        <div class="cap"><h3>Chicago</h3><span>University of Chicago · United States</span></div>
+      </div>
+      <div class="dest rv">
+        <div class="img" style="background-image:url('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&q=80&auto=format&fit=crop')">
+          <div class="arc"></div><span class="plane">✈</span><span class="flag">🇺🇸</span><span class="go">↗</span>
+        </div>
+        <div class="cap"><h3>San Francisco</h3><span>UC Berkeley · United States</span></div>
+      </div>
+      <div class="dest rv">
+        <div class="img" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80&auto=format&fit=crop')">
+          <div class="arc"></div><span class="plane">✈</span><span class="flag">🇫🇷</span><span class="go">↗</span>
+        </div>
+        <div class="cap"><h3>Paris · Fontainebleau</h3><span>INSEAD · France</span></div>
+      </div>
+      <div class="dest rv">
+        <div class="img" style="background-image:url('https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&q=80&auto=format&fit=crop')">
+          <div class="arc"></div><span class="plane">✈</span><span class="flag">🇸🇬</span><span class="go">↗</span>
+        </div>
+        <div class="cap"><h3>Singapore</h3><span>INSEAD Asia · Singapore</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS GALLERY -->
+<section class="pad" style="padding-top:70px">
+  <div class="wrap">
+    <div class="sechead"><div><span class="eyebrow">Inside the immersion</span><h2 class="rv">Days that change how leaders think</h2></div>
+      <p class="rv">Faculty who advise boards and governments, live simulations, company visits and a global peer group.</p></div>
+    <div class="gallery rv">
+      <div class="gitem tall" style="background-image:url('https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?w=900&q=80&auto=format&fit=crop')"><span>On a partner campus</span></div>
+      <div class="gitem" style="background-image:url('https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=700&q=80&auto=format&fit=crop')"><span>Faculty &amp; masterclasses</span></div>
+      <div class="gitem" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?w=700&q=80&auto=format&fit=crop')"><span>World-class institutions</span></div>
+      <div class="gitem" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700&q=80&auto=format&fit=crop')"><span>Live business capstone</span></div>
+      <div class="gitem" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=700&q=80&auto=format&fit=crop')"><span>A global peer network</span></div>
+    </div>
+    <p class="rv" style="margin-top:14px;font-size:12px;color:var(--muted-dark);opacity:.75">Representative imagery — replace with official campus &amp; cohort photography before publishing.</p>
+  </div>
+</section>
+
+<!-- TAILORED BY INDUSTRY -->
+<section class="pad" style="background:var(--paper-2)" id="industries">
+  <div class="wrap">
+    <div class="sechead">
+      <div><span class="eyebrow">Tailored courses</span><h2 class="rv">A cohort designed for your sector</h2></div>
+      <p class="rv">Each program is built around the leaders and business challenges of your industry.</p>
+    </div>
+    <div class="tablewrap rv">
+      <table>
+        <thead><tr><th>Industry</th><th>Immersion focus</th><th>Primary audience</th></tr></thead>
+        <tbody>
+          <tr><td class="ind">IT &amp; GCCs</td><td>Global business ownership · innovation · scaling delivery to strategy</td><td class="aud">CHRO, Head L&amp;D, Delivery &amp; BU Heads, India-GCC CEOs</td></tr>
+          <tr><td class="ind">BFSI</td><td>Global strategy · risk &amp; regulation · succession for critical seats</td><td class="aud">CHRO, HR Head, CXOs, Zonal &amp; Business Heads</td></tr>
+          <tr><td class="ind">Manufacturing &amp; Auto</td><td>Global operations · supply chain · sustainability transition</td><td class="aud">CHRO, Plant &amp; Operations Heads, Manufacturing Heads</td></tr>
+          <tr><td class="ind">Pharma &amp; Healthcare</td><td>Global commercial · market access · leading regulated growth</td><td class="aud">CHRO, Business &amp; Sales Heads, Manufacturing Heads</td></tr>
+          <tr><td class="ind">FMCG &amp; Consumer</td><td>Brand &amp; category at global scale · commercial leadership</td><td class="aud">CHRO, Learning Head, Sales &amp; Category Heads</td></tr>
+          <tr><td class="ind">Consulting &amp; Prof. Services</td><td>Partner-track leadership · practice building · client leadership</td><td class="aud">CHRO, Learning Leader, Partners &amp; Practice Heads</td></tr>
+          <tr><td class="ind">Energy, Oil &amp; Gas</td><td>Energy transition · global capital · large-scale operations</td><td class="aud">CHRO, CXOs, Plant &amp; Operations Heads</td></tr>
+          <tr><td class="ind">Telecom &amp; Media</td><td>Digital transformation · global growth · platform leadership</td><td class="aud">CHRO, Head L&amp;D, Circle &amp; Business Heads</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- PERSONAS: BUILT FOR YOUR ROLE -->
+<section class="pad ink persona" id="roles">
+  <div class="wrap">
+    <div class="sechead"><div><span class="eyebrow">Built for your role</span><h2 class="rv" style="color:#fff">What immersion means for your role</h2></div></div>
+    <div class="tabs rv">
+      <button class="active" data-t="0">CHRO</button>
+      <button data-t="1">CEO &amp; CXO</button>
+      <button data-t="2">Head of L&amp;D</button>
+      <button data-t="3">Head of Talent</button>
+    </div>
+    <div class="tabpanes">
+      <div class="tabpane active">
+        <div class="txt">
+          <h3>You carry the board's succession question — and the CEO's retention one.</h3>
+          <p class="pl">Immersion gives you a talent story you can defend in the boardroom, not just a training line-item.</p>
+          <div class="plist">
+            <div>A visible, ready leadership pipeline you can present to the board</div>
+            <div>Retention of business-critical talent — without starting a compensation war</div>
+            <div>One accountable partner, with outcomes tied to your talent strategy</div>
+          </div>
+        </div>
+        <div class="statpanel sp-a"><div class="sp"><b>89%</b><span>of organisations report a leadership-bench gap</span></div><div class="sp"><b>5×</b><span>cost to replace a senior leader vs. develop one</span></div></div>
+      </div>
+      <div class="tabpane">
+        <div class="txt">
+          <h3>The bench behind you decides how far the business can go.</h3>
+          <p class="pl">Immersion de-risks your most critical seats and prepares leaders to run the business as it goes global.</p>
+          <div class="plist">
+            <div>Leaders ready to run global P&amp;Ls and enter new markets</div>
+            <div>Succession for critical roles built from strength, not a reactive hire</div>
+            <div>A capstone applied to a live business problem — value from day one</div>
+          </div>
+        </div>
+        <div class="statpanel sp-c"><div class="sp"><b>Global</b><span>P&amp;L-ready successors for your critical seats</span></div><div class="sp"><b>20+</b><span>countries in the peer cohort</span></div></div>
+      </div>
+      <div class="tabpane">
+        <div class="txt">
+          <h3>You're measured on impact, not attendance.</h3>
+          <p class="pl">Immersion is engineered to land back in the business — designed, applied and measured.</p>
+          <div class="plist">
+            <div>Strategy-linked design, not an off-the-shelf catalogue</div>
+            <div>A 90-day application plan and a measurable capstone</div>
+            <div>Global faculty and campuses under one partner — less vendor sprawl</div>
+          </div>
+        </div>
+        <div class="statpanel sp-b"><div class="sp"><b>70%</b><span>of leadership growth is experiential (70·20·10)</span></div><div class="sp"><b>90-day</b><span>application plan into the business</span></div></div>
+      </div>
+      <div class="tabpane">
+        <div class="txt">
+          <h3>Your top 5% are the hardest to keep and the costliest to lose.</h3>
+          <p class="pl">Immersion is the signal that keeps your best people building here instead of elsewhere.</p>
+          <div class="plist">
+            <div>A high-potential journey that signals investment and a future</div>
+            <div>A stronger internal-mobility and promotion pipeline</div>
+            <div>Engagement of the people every competitor is trying to poach</div>
+          </div>
+        </div>
+        <div class="statpanel sp-d"><div class="sp"><b>6–12 mo</b><span>structured high-potential journey</span></div><div class="sp"><b>Beats</b><span>a counter-offer as a retention signal</span></div></div>
+      </div>
+    </div>
+    <div class="ctabar rv" style="margin-top:44px">
+      <h3>Every role sees a different return from immersion.</h3>
+      <a href="#hero-form" class="btn btn-gold">Book a consultation <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="band" style="padding:60px 0">
+  <div class="wrap">
+    <div class="row">
+      <div><div class="stat" data-count="30">0</div><div class="lbl">leaders per focused cohort</div></div>
+      <div><div class="stat" data-count="4">0</div><div class="lbl">world-class campus partners</div></div>
+      <div><div class="stat" data-count="20" data-suffix="+">0</div><div class="lbl">nationalities in a global cohort</div></div>
+      <div><div class="stat" data-count="100" data-suffix="+">0</div><div class="lbl">enterprises partnered with Hero Vired</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="pad" id="clients">
+  <div class="wrap">
+    <div class="sechead"><div><span class="eyebrow">Clients</span><h2 class="rv">The companies already sending us<br>their leaders</h2></div></div>
+    <!-- Trim to names approved for public display. -->
+    <div class="logos">
+      <span class="chip rv">Bharat Petroleum</span><span class="chip rv">Schneider Electric</span><span class="chip rv">ITC Limited</span><span class="chip rv">Boston Consulting Group</span><span class="chip rv">Colgate-Palmolive</span><span class="chip rv">HDFC Bank</span><span class="chip rv">Hero FinCorp</span><span class="chip rv">Poonawalla Fincorp</span><span class="chip rv">Ola</span><span class="chip rv">SKF</span><span class="chip rv">Nuvoco Vistas</span><span class="chip rv">Innovaccer</span><span class="chip rv">Hero Future Energies</span><span class="chip rv">LNJ Bhilwara Group</span><span class="chip rv">Rockman Industries</span><span class="chip rv">IGT Solutions</span><span class="chip rv">Unitus Capital</span><span class="chip rv">Wadhwani Foundation</span>
+    </div>
+
+    <div class="quotes">
+      <!-- NOTE: replace with real, attributable quotes + consent. Pills illustrative. -->
+      <div class="quote rv">
+        <span class="mpill">9 in 10 rated it career-defining</span>
+        <p>"Leaders came back thinking about the business at a completely different altitude — and acting on it."</p>
+        <div class="who"><span class="av">C</span><div><b>CHRO</b><small>Global manufacturing group · [replace]</small></div></div>
+      </div>
+      <div class="quote rv">
+        <span class="mpill">Zero regretted-loss attrition, 12 mo</span>
+        <p>"It did more for retaining our top talent than any comp revision — it showed our best people their future is here."</p>
+        <div class="who"><span class="av">H</span><div><b>Head of Leadership Development</b><small>BFSI · [replace]</small></div></div>
+      </div>
+    </div>
+
+    <div class="indchips rv">
+      <span>CHROs</span><span>CEOs &amp; CXOs</span><span>Heads of L&amp;D</span><span>Heads of Talent</span><span>Business Unit Heads</span><span>Plant &amp; Operations Heads</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad" style="background:var(--paper-2)" id="faq">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2 class="rv" style="font-size:clamp(1.7rem,3.2vw,2.5rem);margin-top:6px">The practical answers</h2>
+    <div class="faq">
+      <details class="rv"><summary>How large is a cohort?</summary><p>Typically 20–35 senior leaders per immersion. For larger rollouts we run sequenced cohorts.</p></details>
+      <details class="rv"><summary>Which campuses can we access?</summary><p>MIT, INSEAD, University of Chicago and UC Berkeley, plus a curated global network — matched to your objective and sector.</p></details>
+      <details class="rv"><summary>Can programs be fully customised?</summary><p>Yes. Sector, seniority, objective and the capstone's business problems are designed with your CHRO and L&amp;D team.</p></details>
+      <details class="rv"><summary>How is impact measured?</summary><p>Every immersion is bracketed by a strategy-linked diagnosis and a live-business capstone plus a 90-day application plan.</p></details>
+      <details class="rv"><summary>What does it cost?</summary><p>Depends on cohort size, campus and duration. Book a consultation and we'll scope a proposal against your budget and objectives.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES & RESOURCES -->
+<section class="pad" id="resources">
+  <div class="wrap">
+    <div class="sechead"><div><span class="eyebrow">Case studies &amp; resources</span><h2 class="rv">Proof, playbooks and perspective</h2></div>
+      <p class="rv">How leading companies use immersion — and how to build a program that lasts.</p></div>
+    <!-- Case-study metrics are illustrative templates. Replace with verified numbers + links before publishing. -->
+    <div class="rgrid">
+      <div class="rcard rv">
+        <div class="ri" style="background-image:url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80&auto=format&fit=crop')"></div>
+        <div class="rb"><span class="rtag">Case study · Energy</span><h4>Global immersion for a Fortune 500 energy major</h4><p>30 senior operations leaders; capstone presented to the executive committee.</p><span class="rlink">Read the case →</span></div>
+      </div>
+      <div class="rcard rv">
+        <div class="ri" style="background-image:url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=600&q=80&auto=format&fit=crop')"></div>
+        <div class="rb"><span class="rtag">Case study · GCC</span><h4>Delivery leaders become global business owners</h4><p>2× promotion into global roles; under 5% high-potential attrition over 12 months.</p><span class="rlink">Read the case →</span></div>
+      </div>
+      <div class="rcard rv">
+        <div class="ri" style="background-image:url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80&auto=format&fit=crop')"></div>
+        <div class="rb"><span class="rtag">Guide</span><h4>Designing a leadership immersion that sticks</h4><p>The four-step model we use to tie campus learning to the P&amp;L.</p><span class="rlink">Download →</span></div>
+      </div>
+      <div class="rcard rv">
+        <div class="ri" style="background-image:url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80&auto=format&fit=crop')"></div>
+        <div class="rb"><span class="rtag">Report</span><h4>Retaining high-potentials: the immersion effect</h4><p>Why campus immersion outperforms compensation as a retention signal.</p><span class="rlink">Read →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="finalcta pad">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--gold)">Start the conversation</span>
+    <h2>Design an immersion for your leaders.</h2>
+    <a href="#hero-form" class="btn btn-gold">Book a strategy consultation <span class="arrow">→</span></a>
+    <div class="assure">Reply within one business day · Reviewed by the enterprise team · Confidential</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a href="#top" class="brand"><img class="logoimg" src="hv-logo.svg" alt="Hero Vired" /><small>for Business</small></a>
+        <p class="muted">Global leadership immersions and corporate development for the leaders who will run your business across borders.</p>
+      </div>
+      <div class="fcol"><h5>Programs</h5><a href="#offerings">Global Immersion</a><a href="#offerings">Executive Program</a><a href="#offerings">Custom Cohorts</a><a href="#offerings">Functional Academies</a></div>
+      <div class="fcol"><h5>Explore</h5><a href="#campuses">Campuses</a><a href="#industries">By Industry</a><a href="#clients">Clients</a><a href="#faq">FAQ</a></div>
+      <div class="fcol"><h5>Talk to us</h5><a href="#hero-form">Book a consultation</a><a href="mailto:business@herovired.com">business@herovired.com</a></div>
+    </div>
+    <div class="fbot"><span>© 2026 Hero Vired. A Hero Group venture.</span><span>Global Immersion · Corporate Leadership Development</span></div>
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>20));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*60+'ms';io.observe(el)});
+  const countIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.count,suf=el.dataset.suffix||'';let n=0;const step=Math.max(1,Math.round(to/40));const t=setInterval(()=>{n+=step;if(n>=to){n=to;clearInterval(t)}el.textContent=n+suf},22);countIO.unobserve(el)}),{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(el=>countIO.observe(el));
+  // Tabs — each .tabs group controls its sibling .tabpanes
+  document.querySelectorAll('.tabs').forEach(tabs=>{
+    const panesWrap=tabs.parentElement.querySelector('.tabpanes');if(!panesWrap)return;
+    const panes=panesWrap.querySelectorAll('.tabpane');
+    tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+      tabs.querySelectorAll('button').forEach(x=>x.classList.remove('active'));
+      panes.forEach(p=>p.classList.remove('active'));
+      b.classList.add('active');panes[+b.dataset.t].classList.add('active');});
+  });
+  function handleSubmit(ev){ev.preventDefault();const b=ev.target.querySelector('button');b.textContent='Thank you — we’ll be in touch ✓';b.style.background='#1E7A4C';b.style.color='#fff';setTimeout(()=>ev.target.reset(),200);return false;}
+</script>
+</body>
+</html>
